@@ -127,8 +127,8 @@ US Quality Core inherits all profiles from QI-Core 6.0.0, but not all profiles i
 |**2.1.41 Substance**|
 |&emsp; [US Quality Core Substance](StructureDefinition-us-quality-core-substance.html)*| &mdash; |&emsp; [ Substance]({{site.data.fhir.path}}substance.html)|
 |**2.1.42 Task**|
-|&emsp; [US Quality Core Task](StructureDefinition-us-quality-core-task.html)| &mdash; |&emsp; [ Task]({{site.data.fhir.path}}task.html)|
-|&emsp; [US Quality Core Task Rejected](StructureDefinition-us-quality-core-taskrejected.html)| &mdash; |&emsp; [ Task]({{site.data.fhir.path}}task.html)|
+|&emsp; [US Quality Core Task](StructureDefinition-us-quality-core-task.html)*| &mdash; |&emsp; [ Task]({{site.data.fhir.path}}task.html)|
+|&emsp; [US Quality Core Task Rejected](StructureDefinition-us-quality-core-taskrejected.html)*| &mdash; |&emsp; [ Task]({{site.data.fhir.path}}task.html)|
 {: .list}
 
 
