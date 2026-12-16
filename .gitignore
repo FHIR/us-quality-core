@@ -20,4 +20,6 @@ input-cache/
 /_genonce.sh
 /_updatePublisher.bat
 /_updatePublisher.sh
+/ci.sh
+/clear.bat
 
