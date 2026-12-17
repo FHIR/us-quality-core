@@ -47,25 +47,13 @@
       },
       {
         "id": "Task.basedOn",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.basedOn",
-        "short": "(USCDI+ Quality) Request fulfilled by this task"
+        "short": "Request fulfilled by this task"
       },
       {
         "id": "Task.status",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.status",
-        "short": "(USCDI+ Quality) draft​ | requested​ | received​ | accepted​ | ready​ | cancelled​ | in-progress​ | on-hold​ | failed​ | completed | entered-in-error",
+        "short": "draft​ | requested​ | received​ | accepted​ | ready​ | cancelled​ | in-progress​ | on-hold​ | failed​ | completed | entered-in-error",
         "min": 1,
         "max": "1",
         "binding": {
@@ -75,14 +63,8 @@
       },
       {
         "id": "Task.statusReason",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.statusReason",
-        "short": "(USCDI+ Quality) Reason for current status"
+        "short": "Reason for current status"
       },
       {
         "id": "Task.intent",
@@ -100,14 +82,8 @@
       },
       {
         "id": "Task.code",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.code",
-        "short": "(USCDI+ Quality) Task Type",
+        "short": "Task Type",
         "min": 1,
         "max": "1",
         "binding": {
@@ -118,39 +94,19 @@
       },
       {
         "id": "Task.focus",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.focus",
-        "short": "(USCDI+ Quality) What task is acting on"
+        "short": "What task is acting on"
       },
       {
         "id": "Task.executionPeriod",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.executionPeriod",
-        "short": "(USCDI+ Quality)",
         "min": 1,
         "max": "1",
         "mustSupport": false
       },
       {
         "id": "Task.reasonCode",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.reasonCode",
-        "short": "(USCDI+ Quality)",
         "mustSupport": false
       }
     ]

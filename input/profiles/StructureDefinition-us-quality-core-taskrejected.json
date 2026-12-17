@@ -54,25 +54,13 @@
       },
       {
         "id": "Task.basedOn",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.basedOn",
-        "short": "(USCDI+ Quality) Request fulfilled by this task"
+        "short": "Request fulfilled by this task"
       },
       {
         "id": "Task.status",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.status",
-        "short": "(USCDI+ Quality) The potential performer who claimed ownership of the task has decided not to execute it prior to performing any action",
+        "short": "The potential performer who claimed ownership of the task has decided not to execute it prior to performing any action",
         "min": 1,
         "max": "1",
         "type": [
@@ -84,14 +72,7 @@
       },
       {
         "id": "Task.statusReason",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.statusReason",
-        "short": "(USCDI+ Quality)",
         "min": 1,
         "max": "1",
         "mustSupport": false,
@@ -102,14 +83,8 @@
       },
       {
         "id": "Task.code",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.code",
-        "short": "(USCDI+ Quality) Task Type",
+        "short": "Task Type",
         "min": 1,
         "max": "1",
         "type": [
@@ -147,14 +122,7 @@
       },
       {
         "id": "Task.focus",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.focus",
-        "short": "(USCDI+ Quality)",
         "min": 1,
         "max": "1",
         "mustSupport": false
@@ -187,27 +155,15 @@
       },
       {
         "id": "Task.executionPeriod",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.executionPeriod",
-        "short": "(USCDI+ Quality) The timing the task was rejected and the reason.",
+        "short": "The timing the task was rejected and the reason.",
         "min": 1,
         "max": "1"
       },
       {
         "id": "Task.reasonCode",
-        "extension": [
-          {
-            "url": "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/uscdiplusquality",
-            "valueBoolean": true
-          }
-        ],
         "path": "Task.reasonCode",
-        "short": "(USCDI+ Quality) Why task is needed"
+        "short": "Why task is needed"
       }
     ]
   },

@@ -47,3 +47,7 @@ Reference to draft ValueSet http://hl7.org/fhir/ValueSet/servicerequest-category
 %USQualityCoreCommonTests.cql: Result type List of US Quality Core Condition Encounter Diagnosis of definition TestConditionEncounterDiagnosis is not supported; implementations may not be able to use the result of this expression
 %USQualityCoreCommonTests.cql: Result type List of US Quality Core Condition Problems Health Concerns of definition TestConditionProblemsHealthConcerns is not supported; implementations may not be able to use the result of this expression
 %USQualityCoreCommonTests.cql: Result type List of US Quality Core Device Not Requested of definition TestDeviceNotRequested is not supported; implementations may not be able to use the result of this expression
+
+# Error: This is an IG builder error which will be fixed in the next released: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20Publisher.203.2E0.2E8.20generate.20incorrect.20.3Ch4.3E.20tag/with/650814423
+The page skips a heading level: <h4> 'SHALL Support the Following Implementation Guides' (id=shallIGs) follows <h2> 'CapabilityStatement: US Quality Core Client CapabilitySta...' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
+The page skips a heading level: <h4> 'SHALL Support the Following Implementation Guides' (id=shallIGs) follows <h2> 'CapabilityStatement: US Quality Core Server CapabilitySta...' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)

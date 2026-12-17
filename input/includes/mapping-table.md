@@ -1363,8 +1363,6 @@ The mapping table identifies any US Quality Core profiles defined in this guide 
                             <a href="StructureDefinition-us-quality-core-servicerequest.html">US Quality Core ServiceRequest</a><br />
                             <a href="StructureDefinition-us-quality-core-procedurenotdone.html">US Quality Core Procedure Not Done</a><br />
                             <a href="StructureDefinition-us-quality-core-servicenotrequested.html">US Quality Core Service Not Requested</a><br />
-                            <a href="StructureDefinition-us-quality-core-task.html">US Quality Core Task</a><br />
-                            <a href="StructureDefinition-us-quality-core-taskrejected.html">US Quality Core Task Rejected</a><br />
                     </td>
                     <td>
                     </td>
@@ -1392,8 +1390,6 @@ The mapping table identifies any US Quality Core profiles defined in this guide 
                     <td>
                             <a href="StructureDefinition-us-quality-core-procedure.html">US Quality Core Procedure</a><br />
                             <a href="StructureDefinition-us-quality-core-procedurenotdone.html">US Quality Core Procedure Not Done</a><br />
-                            <a href="StructureDefinition-us-quality-core-task.html">US Quality Core Task</a><br />
-                            <a href="StructureDefinition-us-quality-core-taskrejected.html">US Quality Core Task Rejected</a><br />
                     </td>
                     <td>
                     </td>
@@ -1628,7 +1624,7 @@ In QI-Core 6.0.0, information about principal procedure is represented using the
 
 The following data elements in USCDI+ Quality V1 are out of scope for the
 conformance expectations of this guide. Data elements listed
-here may map to newer published versions of QI-Core or US Core, and the applicable versions are indicated in parentheses next to the profile.
+here may map to newer published versions of QI-Core or US Core, and the applicable versions are indicated in parenthesis next to the profile.
 
 USCDI+ Quality V1 elements that do not have a
 mapping in the table below indicate those elements are not identified as mandatory or Must Support, or tagged
@@ -2082,14 +2078,6 @@ The following profiles include at least one USCDI+ Quality–flagged element and
     <li>
         <a href="StructureDefinition-us-quality-core-simple-observation.html">US Quality Core Simple Observation</a>
     </li>
-
-    <li>
-        <a href="StructureDefinition-us-quality-core-task.html">US Quality Core Task</a>
-    </li>
-
-    <li>
-        <a href="StructureDefinition-us-quality-core-taskrejected.html">US Quality Core Task Rejected</a>
-    </li>
 </ul>
 
 ### Summary List of Out-of-Scope Profiles for Conformance
@@ -2166,5 +2154,13 @@ The following profiles do not include any USCDI+ Quality–flagged elements and 
 
     <li>
         <a href="StructureDefinition-us-quality-core-substance.html">US Quality Core Substance</a>
+    </li>
+
+    <li>
+        <a href="StructureDefinition-us-quality-core-task.html">US Quality Core Task</a>
+    </li>
+
+    <li>
+        <a href="StructureDefinition-us-quality-core-taskrejected.html">US Quality Core Task Rejected</a>
     </li>
 </ul>
